@@ -256,7 +256,7 @@ var availableServices = []*service{
 		Type: "postgresql",
 		Versions: serviceVersions{
 			Deprecated: []string{},
-			Supported:  []string{"15", "16", "17", "18", "19"},
+			Supported:  []string{"15", "16", "17", "18"},
 		},
 	},
 	{
@@ -269,15 +269,15 @@ var availableServices = []*service{
 	{
 		Type: "redis",
 		Versions: serviceVersions{
-			Deprecated: []string{"6.2"},
-			Supported:  []string{"7.2", "8.0", "8.8"},
+			Deprecated: []string{"6.2", "7.2"},
+			Supported:  []string{"8.0", "8.2", "8.8"},
 		},
 	},
 	{
 		Type: "solr",
 		Versions: serviceVersions{
 			Deprecated: []string{},
-			Supported:  []string{"9.1", "9.2", "9.4", "9.6", "9.9", "10.0"},
+			Supported:  []string{"9.1", "9.2", "9.4", "9.6", "9.9", "9.11", "10.0"},
 		},
 	},
 	{
